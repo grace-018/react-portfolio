@@ -83,6 +83,24 @@ function Projects() {
       link: "https://grace-n8n-portfolio.netlify.app/",
       github: "https://github.com/grace-018",
     },
+    {
+      id: 8,
+      image: "/assets/panaderya-bituin.png",
+      alt: "Panaderya Bituin",
+      name: "Panaderya Bituin",
+      description:
+        "A cozy Filipino bakery management game. Chibi customers line up for pandesal, ensaymada, and ube cheese pandesal while you run the panaderya: take bread out of the pugon before it burns, calm impatient customers, hire staff, set prices in pesos, and keep your suki happy, all while paying nightly bills and surviving brownouts and fiesta rushes. Built with Next.js, TypeScript, Phaser, and Tailwind CSS, with original synthesized music, and deployed on Netlify.",
+      link: "https://panaderya-bituin.netlify.app/",
+    },
+    {
+      id: 9,
+      image: "/assets/cozy-bakery.png",
+      alt: "Cozy Bakery",
+      name: "Cozy Bakery",
+      description:
+        "A cozy idle game where you click to bake croissants, hire staff who bake for you, unlock upgrades, and open new locations to earn permanent stars. Progress autosaves in the browser, keeps earning while you're away, and can be exported as a save code. Built with Next.js, React, TypeScript, and Tailwind CSS, and deployed on Netlify.",
+      link: "https://cozy-bakery.netlify.app/",
+    },
   ];
   return (
     <Box
@@ -178,7 +196,7 @@ function Projects() {
                         Frontend Github
                       </Button>{" "}
                     </>
-                  ) : (
+                  ) : proj.github ? (
                     <Button
                       size="small"
                       color="primary"
@@ -188,7 +206,7 @@ function Projects() {
                     >
                       Github
                     </Button>
-                  )}
+                  ) : null /* private repos: website link only */}
                 </CardActions>
               </Card>
             </Grid>

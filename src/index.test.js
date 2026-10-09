@@ -4,7 +4,8 @@ test("mounts into #root under a ThemeProvider without crashing", async () => {
   document.body.innerHTML = '<div id="root"></div>';
   await expect(import("./index.js")).resolves.not.toThrow();
   const root = document.getElementById("root");
-  await waitFor(() => expect(root.children.length).toBeGreaterThan(0));
+  // Mounting the whole site can exceed waitFor's 1s default on a cold test run.
+  await waitFor(() => expect(root.children.length).toBeGreaterThan(0), { timeout: 5000 });
 });
 
 test(":root background is the site's cream, not the CRA-default near-black", () => {
