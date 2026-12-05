@@ -191,6 +191,7 @@ export const projects = [
   },
   {
     id: "n8n",
+    video: "/videos/n8n-automation.mp4",
     image: "/assets/n8n-portfolio.png",
     name: "n8n Automation Portfolio",
     tracks: ["Automation", "Business & Finance"],
@@ -221,6 +222,7 @@ export const projects = [
   },
   {
     id: "cashbuddy",
+    video: "/videos/cash-buddy.mp4",
     image: "/assets/cashbuddy.png",
     name: "Cash Buddy",
     tracks: ["Business & Finance", "Web Apps"],
@@ -233,6 +235,7 @@ export const projects = [
   },
   {
     id: "riffle",
+    video: "/videos/riffle.mp4",
     image: "/assets/riffle.jpg",
     name: "Riffle",
     tracks: ["Web Apps"],
@@ -243,6 +246,7 @@ export const projects = [
   },
   {
     id: "sunny-acres",
+    video: "/videos/sunny-acres.mp4",
     image: "/assets/sunny-acres.jpg",
     name: "Sunny Acres",
     tracks: ["Games"],
@@ -253,6 +257,7 @@ export const projects = [
   },
   {
     id: "panaderya",
+    video: "/videos/panaderya-bituin.mp4",
     image: "/assets/panaderya-bituin.png",
     name: "Panaderya Bituin",
     tracks: ["Games"],
@@ -263,6 +268,7 @@ export const projects = [
   },
   {
     id: "cozy-bakery",
+    video: "/videos/cozy-bakery.mp4",
     image: "/assets/cozy-bakery.png",
     name: "Cozy Bakery",
     tracks: ["Games"],
@@ -273,6 +279,7 @@ export const projects = [
   },
   {
     id: "elemental",
+    video: "/videos/elemental-wars.mp4",
     image: "/assets/elementalwars.png",
     name: "Elemental Wars",
     tracks: ["Games"],

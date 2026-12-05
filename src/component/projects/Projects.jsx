@@ -10,8 +10,10 @@ import {
   Stack,
   Box,
   Chip,
+  Dialog,
+  IconButton,
 } from "@mui/material";
-import { FiArrowUpRight, FiGithub, FiLock } from "react-icons/fi";
+import { FiArrowUpRight, FiGithub, FiLock, FiPlay, FiX } from "react-icons/fi";
 import { projects, projectFilters } from "../../data/profile";
 import { Section, SectionHeading } from "../common/Section";
 
@@ -55,8 +57,42 @@ function ProjectImage({ proj }) {
   );
 }
 
+function VideoDialog({ proj, onClose }) {
+  return (
+    <Dialog
+      open={Boolean(proj)}
+      onClose={onClose}
+      maxWidth="lg"
+      fullWidth
+      PaperProps={{ sx: { bgcolor: "ink.main", color: "#FFFFFF", borderRadius: "20px", overflow: "hidden" } }}
+    >
+      {proj && (
+        <>
+          <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ px: 3, py: 1.5 }}>
+            <Typography sx={{ fontWeight: 700 }}>{proj.name} · demo</Typography>
+            <IconButton aria-label="Close video" onClick={onClose} sx={{ color: "#FFFFFF" }}>
+              <FiX />
+            </IconButton>
+          </Stack>
+          <Box
+            component="video"
+            src={proj.video}
+            poster={proj.image}
+            controls
+            autoPlay
+            muted
+            playsInline
+            sx={{ display: "block", width: "100%", maxHeight: "78vh", bgcolor: "#000000" }}
+          />
+        </>
+      )}
+    </Dialog>
+  );
+}
+
 function Projects() {
   const [filter, setFilter] = useState("All");
+  const [playing, setPlaying] = useState(null);
   const shown =
     filter === "All" ? projects : projects.filter((p) => p.tracks.includes(filter));
 
@@ -122,8 +158,19 @@ function Projects() {
                 </Stack>
               </CardContent>
               <CardActions sx={{ px: 3, pb: 3, pt: 0, flexWrap: "wrap", gap: 1 }}>
+                {proj.video && (
+                  <Button
+                    size="small"
+                    variant="contained"
+                    startIcon={<FiPlay />}
+                    onClick={() => setPlaying(proj)}
+                    sx={{ bgcolor: "accent.main", color: "accent.contrastText", "&:hover": { bgcolor: "#C4861A" } }}
+                  >
+                    Watch Demo
+                  </Button>
+                )}
                 {proj.link && (
-                  <Button size="small" variant="contained" endIcon={<FiArrowUpRight />} component="a" href={proj.link} target="_blank" rel="noreferrer">
+                  <Button size="small" variant="outlined" endIcon={<FiArrowUpRight />} component="a" href={proj.link} target="_blank" rel="noreferrer" sx={{ ml: "0 !important" }}>
                     Live Site
                   </Button>
                 )}
@@ -147,6 +194,7 @@ function Projects() {
           </Grid>
         ))}
       </Grid>
+      <VideoDialog proj={playing} onClose={() => setPlaying(null)} />
     </Section>
   );
 }

@@ -41,3 +41,18 @@ test("projects can be filtered by track", () => {
   expect(source).toMatch(/projectFilters/);
   expect(source).toMatch(/p\.tracks\.includes\(filter\)/);
 });
+
+test("every project video points to a file in public/videos", () => {
+  const data = fs.readFileSync(path.join(__dirname, "../../data/profile.js"), "utf8");
+  const videos = [...data.matchAll(/video: "([^"]+)"/g)].map((m) => m[1]);
+  expect(videos.length).toBeGreaterThan(0);
+  videos.forEach((v) => {
+    expect(fs.existsSync(path.join(__dirname, "../../../public", v))).toBe(true);
+  });
+});
+
+test("cards with a video offer a Watch Demo button", () => {
+  const source = fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8");
+  expect(source).toMatch(/proj\.video &&/);
+  expect(source).toMatch(/Watch Demo/);
+});
