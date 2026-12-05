@@ -1,7 +1,7 @@
 import { Typography, Box, Stack, Button, Grid, Paper } from "@mui/material";
 import { Link as ScrollLink } from "react-scroll";
 import { FiArrowRight } from "react-icons/fi";
-import { hero, stats } from "../../data/profile";
+import { hero, stats, proAdvisorBadge } from "../../data/profile";
 
 function FloatingBadge({ title, sub, sx }) {
   return (
@@ -145,7 +145,19 @@ function Home() {
                   boxShadow: "0 24px 50px rgba(19, 32, 43, 0.18)",
                 }}
               />
-              <FloatingBadge title="QuickBooks Online" sub="Certified" sx={{ top: 28, left: -36 }} />
+              <Box
+                component="img"
+                src={proAdvisorBadge.src}
+                alt={proAdvisorBadge.alt}
+                sx={{
+                  position: "absolute",
+                  top: { xs: 16, sm: 24 },
+                  left: { xs: -14, sm: -40 },
+                  width: { xs: 78, sm: 104 },
+                  height: "auto",
+                  filter: "drop-shadow(0 10px 18px rgba(19, 32, 43, 0.22))",
+                }}
+              />
               <FloatingBadge title="CS Professional" sub="Rating 91.23" sx={{ bottom: 40, right: -28 }} />
             </Box>
           </Grid>

@@ -1,6 +1,6 @@
 import { Box, Stack, Typography, Paper, Grid } from "@mui/material";
 import { FiAward, FiCheck } from "react-icons/fi";
-import { experience, education, credentials } from "../../data/profile";
+import { experience, education, credentials, proAdvisorBadge } from "../../data/profile";
 import { Section, SectionHeading } from "../common/Section";
 
 function Experience() {
@@ -81,9 +81,17 @@ function Experience() {
               </Typography>
             </Paper>
             <Paper elevation={0} sx={{ p: 3.5, border: "1px solid", borderColor: "divider" }}>
-              <Typography variant="overline" sx={{ color: "primary.main" }}>
-                Certifications, training & eligibility
-              </Typography>
+              <Stack direction="row" spacing={2} alignItems="flex-start" justifyContent="space-between">
+                <Typography variant="overline" sx={{ color: "primary.main" }}>
+                  Certifications, training & eligibility
+                </Typography>
+                <Box
+                  component="img"
+                  src={proAdvisorBadge.src}
+                  alt={proAdvisorBadge.alt}
+                  sx={{ width: 72, height: "auto", flexShrink: 0 }}
+                />
+              </Stack>
               <Stack spacing={1.5} sx={{ mt: 1.5 }}>
                 {credentials.map((c) => (
                   <Stack direction="row" spacing={1.25} key={c}>

@@ -4,6 +4,11 @@
 // Public copy (no phone number) served from this site: public/Mary-Grace-Sio-Resume.pdf
 export const resumeUrl = "/Mary-Grace-Sio-Resume.pdf";
 
+export const proAdvisorBadge = {
+  src: "/assets/quickbooks-proadvisor-badge.png",
+  alt: "Intuit QuickBooks Certified ProAdvisor, Online",
+};
+
 export const links = {
   linkedin: "https://www.linkedin.com/in/mary-grace-sio-213b83269/",
   github: "https://github.com/grace-018",
@@ -28,7 +33,7 @@ export const hero = {
   facts: [
     "BS Accountancy, Adamson University",
     "Career Service Professional · 91.23",
-    "QuickBooks Online Certified",
+    "QuickBooks Certified ProAdvisor",
     "4+ yrs e-commerce & CMS operations",
   ],
 };
@@ -45,7 +50,7 @@ export const about = {
       summary:
         "Recording transactions, A/R and A/P, reconciliation, invoicing and audit-ready filing.",
       tools: ["QuickBooks Online", "Excel", "Google Sheets"],
-      proof: "BS Accountancy · QuickBooks Online certified · built a full accounting & POS system",
+      proof: "BS Accountancy · QuickBooks Certified ProAdvisor · built a full accounting & POS system",
     },
     {
       title: "E-commerce & Data Operations",
@@ -116,7 +121,7 @@ export const education = {
 export const credentials = [
   "Career Service Professional, Civil Service Commission (2024) · Rating 91.23",
   "Career Service Subprofessional, Civil Service Commission (2024) · Rating 90.57",
-  "QuickBooks Online Certification (2022)",
+  "QuickBooks Certified ProAdvisor, Online (2022)",
   "Introduction to Bookkeeping, TESDA Online Program (2025)",
   "Full Stack Web Development Program, UPLIFT Code Camp (2023)",
   "RDM 203: Document Control for Government & Public Sector, Stellar Training (2025)",
