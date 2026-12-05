@@ -56,3 +56,8 @@ test("cards with a video offer a Watch Demo button", () => {
   expect(source).toMatch(/proj\.video &&/);
   expect(source).toMatch(/Watch Demo/);
 });
+
+test("demo videos play with their narration (not muted)", () => {
+  const source = fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8");
+  expect(source).not.toMatch(/^\s*muted\s*$/m);
+});

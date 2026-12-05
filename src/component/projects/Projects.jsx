@@ -80,7 +80,6 @@ function VideoDialog({ proj, onClose }) {
             poster={proj.image}
             controls
             autoPlay
-            muted
             playsInline
             sx={{ display: "block", width: "100%", maxHeight: "78vh", bgcolor: "#000000" }}
           />
