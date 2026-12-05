@@ -185,12 +185,14 @@ export const projectFilters = ["All", "Business & Finance", "Automation", "Web A
 export const projects = [
   {
     id: "accounting",
+    video: "/videos/accounting-pos.mp4",
+    image: "/assets/accounting-pos.png",
     name: "Accounting & POS System",
     tracks: ["Business & Finance", "Web Apps"],
     description:
       "A full-stack accounting system for a Philippine business: double-entry bookkeeping, BIR-ready books and reports, inventory tracking, a point-of-sale module and role-based access. Built from my accountancy background to match how real books are kept.",
     tech: ["Next.js", "Express", "TypeScript", "Supabase"],
-    onRequest: true,
+    link: "https://accounting-management-system-demo.netlify.app/login",
   },
   {
     id: "n8n",
