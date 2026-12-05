@@ -1,7 +1,8 @@
 // All portfolio copy lives here so it can be retuned for a role
 // without touching any layout code.
 
-export const resumeUrl = "https://tinyurl.com/5ecwfas7";
+// Public copy (no phone number) served from this site: public/Mary-Grace-Sio-Resume.pdf
+export const resumeUrl = "/Mary-Grace-Sio-Resume.pdf";
 
 export const links = {
   linkedin: "https://www.linkedin.com/in/mary-grace-sio-213b83269/",
@@ -11,7 +12,7 @@ export const links = {
 };
 
 export const stats = [
-  { value: "5 yrs", label: "Operations, CMS & e-commerce experience" },
+  { value: "4+ yrs", label: "Operations, CMS & e-commerce experience" },
   { value: "10+", label: "Brand websites and B2B platforms managed" },
   { value: "91.23", label: "Career Service Professional rating" },
   { value: "BSA", label: "Accountancy degree, Adamson University" },
@@ -23,12 +24,12 @@ export const hero = {
   name: "Mary Grace Sio",
   headline: "Operations, Accounting & Web Systems Specialist",
   pitch:
-    "Accountancy graduate with 5 years of keeping business data, e-commerce platforms and websites accurate, plus the web and automation skills to make that work faster.",
+    "Accountancy graduate with 4+ years of keeping business data, e-commerce platforms and websites accurate, plus the web and automation skills to make that work faster.",
   facts: [
     "BS Accountancy, Adamson University",
     "Career Service Professional · 91.23",
     "QuickBooks Online Certified",
-    "5 yrs e-commerce & CMS operations",
+    "4+ yrs e-commerce & CMS operations",
   ],
 };
 
@@ -76,9 +77,11 @@ export const experience = [
     company: "Empower Tribe HQ FZE · Independent Contractor",
     period: "Dec 2025 – Jul 2026",
     points: [
-      "Kept version-controlled records and documentation for every system change, to audit-trail standards.",
-      "Prepared UAT documentation and coordinated sign-off from multiple stakeholders on schedule.",
-      "Managed structured data pipelines and kept data consistent across systems.",
+      "Maintained multi-brand web platforms in Magnolia CMS and built responsive interfaces with Next.js and TypeScript.",
+      "Configured and validated B2B e-commerce in nopCommerce, including pricing logic, customer roles and plugin testing.",
+      "Used AI tools to build Python and Groovy scripts for data extraction, PDF processing and automated Excel reports.",
+      "Migrated the Aston Microphones and Coolaudio websites into Magnolia CMS, checking data integrity throughout.",
+      "Prepared UAT test cases and documentation, coordinated stakeholder sign-off, and kept version-controlled records of every change.",
     ],
   },
   {
