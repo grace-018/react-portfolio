@@ -232,6 +232,26 @@ export const projects = [
     github2: "https://github.com/grace-018/cash-buddy-backend",
   },
   {
+    id: "riffle",
+    image: "/assets/riffle.jpg",
+    name: "Riffle",
+    tracks: ["Web Apps"],
+    description:
+      "Turns a stack of images into a page-turning 3D flipbook or a frame-by-frame animation, right in the browser. Exports to a self-contained HTML book, PDF, GIF or video. Nothing is uploaded: images never leave the device.",
+    tech: ["Next.js", "React", "Tailwind", "jsPDF", "MediaRecorder"],
+    link: "https://flipriffle.netlify.app/",
+  },
+  {
+    id: "sunny-acres",
+    image: "/assets/sunny-acres.jpg",
+    name: "Sunny Acres",
+    tracks: ["Games"],
+    description:
+      "A cozy farming game: plow, plant, harvest, raise animals, decorate, level up and visit neighbours. All the art is drawn in code on a canvas, with a scripted balance test that plays the economy to tune prices.",
+    tech: ["JavaScript", "HTML Canvas", "CSS"],
+    link: "https://sunny-acres-farm.netlify.app/",
+  },
+  {
     id: "panaderya",
     image: "/assets/panaderya-bituin.png",
     name: "Panaderya Bituin",
