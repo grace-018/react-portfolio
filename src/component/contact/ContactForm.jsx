@@ -11,7 +11,8 @@ const ContactMe = () => {
       wrap="true"
       alignItems="center"
       sx={{
-        height: "80vh", // Adjust the height for smaller screens
+        minHeight: "80vh",
+        py: 6,
         width: "100%", // Adjust the width for smaller screens
         margin: "auto",
         bgcolor: "background.default",
@@ -29,7 +30,14 @@ const ContactMe = () => {
             textAlign: "center", // Center the text on smaller screens
           }}
         >
-          Contact Me
+          Let’s Work Together
+        </Typography>
+        <Typography
+          variant="subtitle1"
+          sx={{ textAlign: "center", maxWidth: 560, alignSelf: "center", px: 2 }}
+        >
+          Hiring for accounting, operations, admin or web work? Send me a
+          message and I’ll get back to you.
         </Typography>
         <form
           action="https://formspree.io/f/mnqkpnva"

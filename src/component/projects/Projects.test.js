@@ -18,8 +18,12 @@ test("Project cards have a hover transition", () => {
   expect(source).toMatch(/translateY/);
 });
 
+const projectSources = () =>
+  fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8") +
+  fs.readFileSync(path.join(__dirname, "../../data/profile.js"), "utf8");
+
 test("Game projects link to their live sites without a GitHub repo", () => {
-  const source = fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8");
+  const source = projectSources();
   expect(source).toMatch(/panaderya-bituin\.netlify\.app/);
   expect(source).toMatch(/cozy-bakery\.netlify\.app/);
   // Their repos are private, so the Github button must be optional.
@@ -27,7 +31,13 @@ test("Game projects link to their live sites without a GitHub repo", () => {
 });
 
 test("TripCanvas project entry is preserved", () => {
-  const source = fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8");
+  const source = projectSources();
   expect(source).toMatch(/TripCanvas/);
   expect(source).toMatch(/tripcanvas\.netlify\.app/);
+});
+
+test("projects can be filtered by track", () => {
+  const source = projectSources();
+  expect(source).toMatch(/projectFilters/);
+  expect(source).toMatch(/p\.tracks\.includes\(filter\)/);
 });

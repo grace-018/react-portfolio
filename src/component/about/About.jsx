@@ -1,4 +1,5 @@
-import { Avatar, Typography, Stack, Box } from "@mui/material";
+import { Avatar, Typography, Stack, Box, Grid, Card, CardContent, Chip } from "@mui/material";
+import { about } from "../../data/profile";
 
 function About() {
   return (
@@ -6,82 +7,82 @@ function About() {
       id="about"
       display="flex"
       justifyContent="center"
-      wrap="true"
       sx={{
-        height: "auto", // Adjust the height for smaller screens
-        width: "100%", // Adjust the width for smaller screens
-        margin: "auto",
+        width: "100%",
         bgcolor: "background.alt",
         paddingTop: { xs: 4, md: 8 },
-        paddingBottom: { xs: 6, md: 22 },
+        paddingBottom: { xs: 6, md: 10 },
       }}
     >
-      <Stack spacing={5} direction="column" sx={{ width: "80vw" }}>
-        <Typography
-          variant="h4"
-          sx={{
-            fontFamily: "Didact Gothic",
-            fontWeight: "600",
-            color: "inherit",
-            textDecoration: "none",
-            alignSelf: "center",
-            textAlign: "center", // Center the text on smaller screens
-          }}
-        >
+      <Stack spacing={5} sx={{ width: "88%", maxWidth: 1200 }}>
+        <Typography variant="h4" sx={{ fontWeight: 600, textAlign: "center" }}>
           About Me
         </Typography>
 
-        <Avatar
-          alt="Grace"
-          src="/assets/grace.png"
-          sx={{
-            width: 300,
-            height: 300,
-            alignSelf: "center",
-            textAlign: "center",
-            boxShadow: "0 8px 24px rgba(101, 69, 31, 0.35)",
-            border: "4px solid",
-            borderColor: "background.default",
-          }}
-        />
-        <Typography
-          variant="h6"
-          sx={{
-            fontFamily: "Didact Gothic",
-            color: "inherit",
-            textDecoration: "none",
-            alignSelf: "center",
-            textAlign: "center",
-          }}
+        <Stack
+          direction={{ xs: "column", md: "row" }}
+          spacing={{ xs: 3, md: 6 }}
+          alignItems="center"
         >
-          I’m a web developer and accounting professional who enjoys working at
-          the intersection of tech and finance.
-        </Typography>
+          <Avatar
+            alt="Mary Grace Sio"
+            src="/assets/grace.png"
+            sx={{
+              width: { xs: 220, md: 280 },
+              height: { xs: 220, md: 280 },
+              flexShrink: 0,
+              boxShadow: "0 8px 24px rgba(101, 69, 31, 0.35)",
+              border: "4px solid",
+              borderColor: "background.default",
+            }}
+          />
+          <Stack spacing={2}>
+            <Typography variant="h5" sx={{ fontWeight: 600 }}>
+              {about.lead}
+            </Typography>
+            {about.body.map((p) => (
+              <Typography key={p.slice(0, 20)} variant="subtitle1" sx={{ fontSize: "1.05rem" }}>
+                {p}
+              </Typography>
+            ))}
+          </Stack>
+        </Stack>
 
-        <Typography
-          variant="subtitle1"
-          sx={{
-            fontFamily: "Didact Gothic",
-            color: "inherit",
-            textDecoration: "none",
-            alignSelf: "center",
-            textAlign: "center",
-          }}
-        >
-          With a background in accountancy and hands-on experience in web
-          development, I bring both analytical precision and creative
-          problem-solving to the projects I take on. <br />
-          I’ve managed websites, content systems, and e-commerce platforms,
-          while also handling financial records, bookkeeping, and data
-          management. On the tech side, I love building with HTML, CSS,
-          JavaScript, and React, and I’ve created projects like an interactive
-          game and a finance tracker app. On the accounting side, I’m skilled in
-          Excel, QuickBooks, and financial reporting, which keeps my work
-          detail-oriented and well-organized. <br />
-          Whether I’m coding a new feature or balancing the books, I enjoy
-          finding smart, efficient solutions and making processes smoother for
-          everyone.
+        <Typography variant="h5" sx={{ fontWeight: 600, textAlign: "center", pt: 2 }}>
+          How I Can Help Your Team
         </Typography>
+        <Grid container spacing={3} sx={{ "&&": { ml: -3 } }}>
+          {about.tracks.map((track) => (
+            <Grid item xs={12} sm={6} md={3} key={track.title}>
+              <Card
+                sx={{
+                  height: "100%",
+                  borderTop: "4px solid",
+                  borderColor: "accent.main",
+                  transition: "transform 0.2s ease, box-shadow 0.2s ease",
+                  "&:hover": { transform: "translateY(-4px)", boxShadow: 6 },
+                }}
+              >
+                <CardContent>
+                  <Typography variant="h6" sx={{ fontWeight: 600, lineHeight: 1.3, mb: 1 }}>
+                    {track.title}
+                  </Typography>
+                  <Typography variant="body2" sx={{ mb: 2 }}>
+                    {track.summary}
+                  </Typography>
+                  <Stack direction="row" flexWrap="wrap" gap={0.75} sx={{ mb: 2 }}>
+                    {track.tools.map((t) => (
+                      <Chip key={t} label={t} size="small" sx={{ bgcolor: "background.alt" }} />
+                    ))}
+                  </Stack>
+                  <Typography variant="body2" color="text.secondary" sx={{ fontStyle: "italic" }}>
+                    {track.proof}
+                  </Typography>
+                </CardContent>
+              </Card>
+            </Grid>
+          ))}
+        </Grid>
       </Stack>
     </Box>
   );

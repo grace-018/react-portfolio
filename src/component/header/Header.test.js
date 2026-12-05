@@ -13,7 +13,7 @@ function renderHeader() {
 
 test("renders all nav links and Resume", () => {
   renderHeader();
-  ["About", "Skills", "Projects", "Contact Me", "Resume"].forEach((label) => {
+  ["About", "Experience", "Skills", "Projects", "Contact Me", "Resume"].forEach((label) => {
     expect(screen.getAllByText(label).length).toBeGreaterThanOrEqual(1);
   });
 });

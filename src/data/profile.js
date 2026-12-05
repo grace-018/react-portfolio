@@ -1,0 +1,248 @@
+// All portfolio copy lives here so it can be retuned for a role
+// without touching any layout code.
+
+export const hero = {
+  greeting: "HELLO, I'M",
+  name: "Mary Grace Sio",
+  headline: "Operations, Accounting & Web Systems Specialist",
+  pitch:
+    "Accountancy graduate with 5 years of keeping business data, e-commerce platforms and websites accurate, plus the web and automation skills to make that work faster.",
+  facts: [
+    "BS Accountancy, Adamson University",
+    "Career Service Professional · 91.23",
+    "QuickBooks Online Certified",
+    "5 yrs e-commerce & CMS operations",
+  ],
+};
+
+export const about = {
+  lead: "I sit where numbers, operations and technology meet.",
+  body: [
+    "I studied accountancy, then spent four years at Music Tribe keeping product, pricing and order data correct across 10+ brand websites and B2B e-commerce platforms, working with Sales, IT and Finance every day. Most recently I worked as a frontend developer and CMS specialist, documenting every change and running user acceptance testing (UAT) and sign-off with stakeholders.",
+    "That mix means I can reconcile the books, clean up a messy spreadsheet, keep an online store's catalogue right, and build the tool or automation that stops the mess from coming back.",
+  ],
+  tracks: [
+    {
+      title: "Accounting & Bookkeeping",
+      summary:
+        "Recording transactions, A/R and A/P, reconciliation, invoicing and audit-ready filing.",
+      tools: ["QuickBooks Online", "Excel", "Google Sheets"],
+      proof: "BS Accountancy · QuickBooks Online certified · built a full accounting & POS system",
+    },
+    {
+      title: "E-commerce & Data Operations",
+      summary:
+        "Product listings, pricing and inventory data, B2B account setup, and finding and fixing data discrepancies.",
+      tools: ["NopCommerce", "Magnolia CMS", "Microsoft CRM", "Excel"],
+      proof: "4 years running 10+ brand sites and B2B platforms at Music Tribe",
+    },
+    {
+      title: "Admin & Virtual Assistance",
+      summary:
+        "Records and document control, reports, inbox-style coordination across teams, and clear written communication.",
+      tools: ["Microsoft 365", "Google Workspace", "Wrike", "Slack"],
+      proof: "Civil Service Professional (91.23) · document-control and office-management training",
+    },
+    {
+      title: "Web Development & Automation",
+      summary:
+        "Websites, full-stack web apps and no-code automations that remove repetitive manual work.",
+      tools: ["React", "Next.js", "TypeScript", "Node/Express", "n8n"],
+      proof: "Frontend developer contract · UPLIFT Code Camp · live apps and n8n workflows below",
+    },
+  ],
+};
+
+export const experience = [
+  {
+    role: "Frontend Developer & CMS Specialist",
+    company: "Empower Tribe HQ FZE · Independent Contractor",
+    period: "Dec 2025 – Jul 2026",
+    points: [
+      "Kept version-controlled records and documentation for every system change, to audit-trail standards.",
+      "Prepared UAT documentation and coordinated sign-off from multiple stakeholders on schedule.",
+      "Managed structured data pipelines and kept data consistent across systems.",
+    ],
+  },
+  {
+    role: "Web Specialist",
+    company: "Music Tribe (Music Global Shared Services Inc.) · Makati City",
+    period: "May 2021 – Jul 2025",
+    points: [
+      "Managed CMS content and B2B e-commerce for 10+ brand websites: product listings, pricing and inventory.",
+      "Ran regular data audits to find and correct discrepancies, improving the reliability of internal reports.",
+      "Built Excel reports from large product and pricing data sets for operational and financial decisions.",
+      "Handled B2B account setup and order-processing issues, resolving billing discrepancies with Sales, IT and Finance.",
+    ],
+  },
+  {
+    role: "Accounting Assistant (Internship)",
+    company: "Asia Pacific Digital · Makati City",
+    period: "May 2016 – Jul 2016",
+    points: [
+      "Recorded transactions and supported A/R, A/P and disbursements.",
+      "Reviewed and reconciled expense reports and financial documents before senior review.",
+      "Kept an organised filing system for vouchers and receipts to support audit readiness.",
+    ],
+  },
+];
+
+export const education = {
+  degree: "Bachelor of Science in Accountancy",
+  school: "Adamson University",
+  year: "2017",
+};
+
+export const credentials = [
+  "Career Service Professional, Civil Service Commission (2024) · Rating 91.23",
+  "Career Service Subprofessional, Civil Service Commission (2024) · Rating 90.57",
+  "QuickBooks Online Certification (2022)",
+  "Introduction to Bookkeeping, TESDA Online Program (2025)",
+  "Full Stack Web Development Program, UPLIFT Code Camp (2023)",
+  "RDM 203: Document Control for Government & Public Sector, Stellar Training (2025)",
+  "Office & Administrative Management Training, Stellar Training (2025)",
+  "Microsoft 365 Masterclass, Virtual Mentors (2025)",
+];
+
+export const skillGroups = [
+  {
+    title: "Accounting & Finance",
+    items: [
+      "Bookkeeping",
+      "Accounts Payable / Receivable",
+      "Bank & account reconciliation",
+      "Billing & invoicing",
+      "Expense monitoring",
+      "Financial reports",
+      "QuickBooks Online",
+    ],
+  },
+  {
+    title: "Operations & Admin",
+    items: [
+      "Data entry & validation",
+      "Records & document control",
+      "Excel reporting",
+      "Product & pricing data",
+      "B2B account setup",
+      "UAT & stakeholder sign-off",
+      "Cross-team coordination",
+    ],
+  },
+  {
+    title: "Business Tools",
+    items: [
+      "Microsoft 365",
+      "Google Workspace",
+      "Microsoft CRM",
+      "NopCommerce",
+      "Magnolia CMS",
+      "Wrike",
+      "Azure DevOps",
+      "Slack",
+      "Figma",
+    ],
+  },
+  {
+    title: "Web & Automation",
+    items: [
+      "HTML & CSS",
+      "JavaScript & TypeScript",
+      "React & Next.js",
+      "Node.js & Express",
+      "Supabase / PostgreSQL",
+      "MongoDB",
+      "Tailwind & Material UI",
+      "Git & Postman",
+      "n8n",
+    ],
+  },
+];
+
+// tracks: which filter chips a project shows under
+export const projectFilters = ["All", "Business & Finance", "Automation", "Web Apps", "Games"];
+
+export const projects = [
+  {
+    id: "accounting",
+    name: "Accounting & POS System",
+    tracks: ["Business & Finance", "Web Apps"],
+    description:
+      "A full-stack accounting system for a Philippine business: double-entry bookkeeping, BIR-ready books and reports, inventory tracking, a point-of-sale module and role-based access. Built from my accountancy background to match how real books are kept.",
+    tech: ["Next.js", "Express", "TypeScript", "Supabase"],
+    onRequest: true,
+  },
+  {
+    id: "n8n",
+    image: "/assets/n8n-portfolio.png",
+    name: "n8n Automation Portfolio",
+    tracks: ["Automation", "Business & Finance"],
+    description:
+      "Workflow automations for everyday business problems: AI audio transcription, customer-support and registration routing, scheduled Telegram bots, AI document summaries, automated file sharing and website uptime alerts.",
+    tech: ["n8n", "Google Gemini", "Google Workspace", "Slack", "Telegram"],
+    link: "https://grace-n8n-portfolio.netlify.app/",
+  },
+  {
+    id: "lesson-plan",
+    name: "Lesson Plan Review",
+    tracks: ["Automation", "Web Apps"],
+    description:
+      "A review workflow for a school. Teachers submit weekly Google Docs lesson plans, master teachers pass or return them with notes, and passed plans are saved as PDFs in an organised Google Drive archive. Edits made after approval are detected automatically.",
+    tech: ["Next.js", "Express", "TypeScript", "Google Drive API"],
+    onRequest: true,
+  },
+  {
+    id: "tripcanvas",
+    image: "/assets/tripcanvas.png",
+    name: "TripCanvas",
+    tracks: ["Web Apps", "Business & Finance"],
+    description:
+      "A full-stack travel planner: day-by-day itineraries with budget tracking, an expense splitter, a shared packing checklist, notes and public itinerary sharing.",
+    tech: ["Next.js", "Supabase", "Express", "TypeScript"],
+    link: "https://tripcanvas.netlify.app/",
+    github: "https://github.com/grace-018/travel-planner",
+  },
+  {
+    id: "cashbuddy",
+    image: "/assets/cashbuddy.png",
+    name: "Cash Buddy",
+    tracks: ["Business & Finance", "Web Apps"],
+    description:
+      "An income and expense tracker, built twice: first as a pure React app, then with its own Node/Express and MongoDB backend so records are saved per user.",
+    tech: ["React", "Node.js", "Express", "MongoDB"],
+    link: "https://cash-buddy-dmae.onrender.com/",
+    github: "https://github.com/grace-018/cash-buddy-FE",
+    github2: "https://github.com/grace-018/cash-buddy-backend",
+  },
+  {
+    id: "panaderya",
+    image: "/assets/panaderya-bituin.png",
+    name: "Panaderya Bituin",
+    tracks: ["Games"],
+    description:
+      "A cozy Filipino bakery management game: bake pandesal in the pugon, serve impatient customers, hire staff, set prices in pesos and pay the nightly bills. Original synthesized music.",
+    tech: ["Next.js", "TypeScript", "Phaser", "Tailwind"],
+    link: "https://panaderya-bituin.netlify.app/",
+  },
+  {
+    id: "cozy-bakery",
+    image: "/assets/cozy-bakery.png",
+    name: "Cozy Bakery",
+    tracks: ["Games"],
+    description:
+      "An idle baking game with staff, upgrades and new locations. Progress autosaves, keeps earning while you're away and can be exported as a save code.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind"],
+    link: "https://cozy-bakery.netlify.app/",
+  },
+  {
+    id: "elemental",
+    image: "/assets/elementalwars.png",
+    name: "Elemental Wars",
+    tracks: ["Games"],
+    description:
+      "A rock-paper-scissors style browser game against the computer, played with six elements: Light, Dark, Wind, Fire, Water and Earth.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    link: "https://grace-018.github.io/elemental-wars/",
+    github: "https://github.com/grace-018/elemental-wars",
+  },
+];

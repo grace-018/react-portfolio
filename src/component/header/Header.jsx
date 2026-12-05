@@ -34,6 +34,7 @@ function Header() {
 
   const pages = [
     { to: "about", text: "About" },
+    { to: "experience", text: "Experience" },
     { to: "skills", text: "Skills" },
     { to: "projects", text: "Projects" },
     { to: "contact", text: "Contact Me" },
