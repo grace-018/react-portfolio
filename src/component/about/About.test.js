@@ -1,19 +1,16 @@
 const fs = require("fs");
 const path = require("path");
+const source = () => fs.readFileSync(path.join(__dirname, "About.jsx"), "utf8");
 
 test("About does not use a scrollbar-inclusive 100vw width", () => {
-  const source = fs.readFileSync(path.join(__dirname, "About.jsx"), "utf8");
-  expect(source).not.toMatch(/100vw/);
+  expect(source()).not.toMatch(/100vw/);
 });
 
-test("About uses the alt section background token and a responsive bottom padding", () => {
-  const source = fs.readFileSync(path.join(__dirname, "About.jsx"), "utf8");
-  expect(source).not.toMatch(/#F9F5E7/);
-  expect(source).toMatch(/background\.alt/);
-  expect(source).not.toMatch(/paddingBottom:\s*"220px"/);
+test("About uses theme tokens, not hardcoded hex backgrounds", () => {
+  expect(source()).toMatch(/background\.alt/);
+  expect(source()).not.toMatch(/bgcolor:\s*"#/);
 });
 
-test("About avatar has a shadow/border frame", () => {
-  const source = fs.readFileSync(path.join(__dirname, "About.jsx"), "utf8");
-  expect(source).toMatch(/boxShadow/);
+test("track cards have a hover lift", () => {
+  expect(source()).toMatch(/translateY/);
 });

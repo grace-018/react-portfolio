@@ -9,7 +9,7 @@ test("Projects does not use a scrollbar-inclusive 100vw width", () => {
 test("Projects uses the alt section background token", () => {
   const source = fs.readFileSync(path.join(__dirname, "Projects.jsx"), "utf8");
   expect(source).not.toMatch(/background:\s*"#F9F5E7/);
-  expect(source).toMatch(/bgcolor:\s*"background\.alt"/);
+  expect(source).toMatch(/bg="background\.alt"/);
 });
 
 test("Project cards have a hover transition", () => {

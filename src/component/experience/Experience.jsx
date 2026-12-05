@@ -1,89 +1,106 @@
 import { Box, Stack, Typography, Paper, Grid } from "@mui/material";
+import { FiAward, FiCheck } from "react-icons/fi";
 import { experience, education, credentials } from "../../data/profile";
+import { Section, SectionHeading } from "../common/Section";
 
 function Experience() {
   return (
-    <Box
-      id="experience"
-      display="flex"
-      justifyContent="center"
-      sx={{
-        width: "100%",
-        bgcolor: "background.default",
-        paddingTop: { xs: 4, md: 8 },
-        paddingBottom: { xs: 6, md: 10 },
-      }}
-    >
-      <Stack spacing={5} sx={{ width: "88%", maxWidth: 1000 }}>
-        <Typography variant="h4" sx={{ fontWeight: 600, textAlign: "center" }}>
-          Experience
-        </Typography>
-
-        <Stack spacing={0} sx={{ borderLeft: "3px solid", borderColor: "secondary.main", ml: 1 }}>
-          {experience.map((job) => (
-            <Box key={job.role} sx={{ position: "relative", pl: { xs: 3, md: 4 }, pb: 4 }}>
-              <Box
-                sx={{
-                  position: "absolute",
-                  left: -9,
-                  top: 6,
-                  width: 15,
-                  height: 15,
-                  borderRadius: "50%",
-                  bgcolor: "accent.main",
-                  border: "3px solid",
-                  borderColor: "background.default",
-                }}
-              />
-              <Typography variant="h6" sx={{ fontWeight: 600, lineHeight: 1.3 }}>
-                {job.role}
-              </Typography>
-              <Typography variant="body1" sx={{ color: "primary.main" }}>
-                {job.company}
-              </Typography>
-              <Typography variant="body2" color="text.secondary" sx={{ mb: 1 }}>
-                {job.period}
-              </Typography>
-              <Box component="ul" sx={{ m: 0, pl: 2.5 }}>
-                {job.points.map((pt) => (
-                  <Typography component="li" variant="body2" key={pt} sx={{ mb: 0.5 }}>
-                    {pt}
-                  </Typography>
-                ))}
+    <Section id="experience" bg="background.alt">
+      <SectionHeading
+        eyebrow="Experience"
+        title="Where I've done the work"
+        intro="Five years of keeping systems, data and records right, built on an accountancy degree."
+      />
+      <Grid container spacing={{ xs: 5, md: 6 }}>
+        <Grid item xs={12} md={7}>
+          <Stack sx={{ borderLeft: "2px solid", borderColor: "divider", ml: 1 }}>
+            {experience.map((job) => (
+              <Box key={job.role} sx={{ position: "relative", pl: { xs: 3.5, md: 4.5 }, pb: 5 }}>
+                <Box
+                  sx={{
+                    position: "absolute",
+                    left: -9,
+                    top: 4,
+                    width: 16,
+                    height: 16,
+                    borderRadius: "50%",
+                    bgcolor: "background.alt",
+                    border: "4px solid",
+                    borderColor: "primary.main",
+                  }}
+                />
+                <Typography
+                  variant="body2"
+                  sx={{
+                    display: "inline-block",
+                    fontWeight: 700,
+                    color: "primary.main",
+                    bgcolor: "background.paper",
+                    px: 1.25,
+                    py: 0.25,
+                    borderRadius: 999,
+                    mb: 1,
+                  }}
+                >
+                  {job.period}
+                </Typography>
+                <Typography variant="h6" sx={{ lineHeight: 1.3 }}>
+                  {job.role}
+                </Typography>
+                <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5, fontWeight: 600 }}>
+                  {job.company}
+                </Typography>
+                <Stack spacing={1}>
+                  {job.points.map((pt) => (
+                    <Stack direction="row" spacing={1.25} key={pt}>
+                      <Box sx={{ color: "primary.main", pt: "3px", flexShrink: 0 }}>
+                        <FiCheck />
+                      </Box>
+                      <Typography variant="body2" sx={{ lineHeight: 1.7 }}>
+                        {pt}
+                      </Typography>
+                    </Stack>
+                  ))}
+                </Stack>
               </Box>
-            </Box>
-          ))}
-        </Stack>
+            ))}
+          </Stack>
+        </Grid>
 
-        <Grid container spacing={3} sx={{ "&&": { ml: -3 } }}>
-          <Grid item xs={12} md={4}>
-            <Paper sx={{ p: 3, height: "100%" }}>
-              <Typography variant="h6" sx={{ fontWeight: 600, mb: 1 }}>
+        <Grid item xs={12} md={5}>
+          <Stack spacing={3} sx={{ position: { md: "sticky" }, top: { md: 96 } }}>
+            <Paper elevation={0} sx={{ p: 3.5, bgcolor: "primary.main", color: "#FFFFFF" }}>
+              <Typography variant="overline" sx={{ color: "accent.main" }}>
                 Education
               </Typography>
-              <Typography variant="body1">{education.degree}</Typography>
-              <Typography variant="body2" color="text.secondary">
+              <Typography sx={{ fontFamily: "Fraunces", fontSize: "1.4rem", fontWeight: 600, mt: 0.5 }}>
+                {education.degree}
+              </Typography>
+              <Typography sx={{ color: "rgba(255,255,255,0.75)" }}>
                 {education.school} · {education.year}
               </Typography>
             </Paper>
-          </Grid>
-          <Grid item xs={12} md={8}>
-            <Paper sx={{ p: 3, height: "100%" }}>
-              <Typography variant="h6" sx={{ fontWeight: 600, mb: 1 }}>
-                Certifications, Training & Eligibility
+            <Paper elevation={0} sx={{ p: 3.5, border: "1px solid", borderColor: "divider" }}>
+              <Typography variant="overline" sx={{ color: "primary.main" }}>
+                Certifications, training & eligibility
               </Typography>
-              <Box component="ul" sx={{ m: 0, pl: 2.5 }}>
+              <Stack spacing={1.5} sx={{ mt: 1.5 }}>
                 {credentials.map((c) => (
-                  <Typography component="li" variant="body2" key={c} sx={{ mb: 0.5 }}>
-                    {c}
-                  </Typography>
+                  <Stack direction="row" spacing={1.25} key={c}>
+                    <Box sx={{ color: "accent.main", pt: "3px", flexShrink: 0 }}>
+                      <FiAward />
+                    </Box>
+                    <Typography variant="body2" sx={{ lineHeight: 1.6 }}>
+                      {c}
+                    </Typography>
+                  </Stack>
                 ))}
-              </Box>
+              </Stack>
             </Paper>
-          </Grid>
+          </Stack>
         </Grid>
-      </Stack>
-    </Box>
+      </Grid>
+    </Section>
   );
 }
 

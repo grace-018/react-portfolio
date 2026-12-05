@@ -1,8 +1,25 @@
 // All portfolio copy lives here so it can be retuned for a role
 // without touching any layout code.
 
+export const resumeUrl = "https://tinyurl.com/5ecwfas7";
+
+export const links = {
+  linkedin: "https://www.linkedin.com/in/mary-grace-sio-213b83269/",
+  github: "https://github.com/grace-018",
+  gitlab: "https://gitlab.com/Grace.Sio",
+  facebook: "https://www.facebook.com/graces018/",
+};
+
+export const stats = [
+  { value: "5 yrs", label: "Operations, CMS & e-commerce experience" },
+  { value: "10+", label: "Brand websites and B2B platforms managed" },
+  { value: "91.23", label: "Career Service Professional rating" },
+  { value: "BSA", label: "Accountancy degree, Adamson University" },
+];
+
 export const hero = {
-  greeting: "HELLO, I'M",
+  availability: "Open to accounting, operations, admin & web roles",
+  greeting: "Hi, I'm",
   name: "Mary Grace Sio",
   headline: "Operations, Accounting & Web Systems Specialist",
   pitch:
