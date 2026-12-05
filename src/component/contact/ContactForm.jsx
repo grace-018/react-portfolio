@@ -1,4 +1,4 @@
-import { TextField, Button, Typography, Stack, Grid, Paper, Box } from "@mui/material";
+import { TextField, Button, Stack, Grid, Paper, Box } from "@mui/material";
 import { FiLinkedin, FiGithub, FiFileText, FiSend } from "react-icons/fi";
 import { links, resumeUrl } from "../../data/profile";
 import { Section, SectionHeading } from "../common/Section";
