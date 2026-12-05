@@ -202,12 +202,14 @@ export const projects = [
   },
   {
     id: "lesson-plan",
+    video: "/videos/lesson-plan-review.mp4",
+    image: "/assets/lesson-plan-review.png",
     name: "Lesson Plan Review",
     tracks: ["Automation", "Web Apps"],
     description:
       "A review workflow for a school. Teachers submit weekly Google Docs lesson plans, master teachers pass or return them with notes, and passed plans are saved as PDFs in an organised Google Drive archive. Edits made after approval are detected automatically.",
     tech: ["Next.js", "Express", "TypeScript", "Google Drive API"],
-    onRequest: true,
+    link: "https://lesson-plan-review-demo.netlify.app/",
   },
   {
     id: "tripcanvas",
